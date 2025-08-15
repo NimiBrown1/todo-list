@@ -1,7 +1,7 @@
 import React, { useState } from 'react'
 
 function ToDoList(){
-    const [tasks, setTasks] = useState(["gooon","play fc", "lift weights"]);
+    const [tasks, setTasks] = useState(["practice leetcode problems","research new technologies", "lift weights"]);
     const [newTask, setNewTask] = useState("");
 
     function handleInputChange(event){
